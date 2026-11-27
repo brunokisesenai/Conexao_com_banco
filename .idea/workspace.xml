@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="" />
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,6 +22,8 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master"
   }
 }]]></component>
@@ -40,6 +42,27 @@
       <option name="presentableId" value="Default" />
       <updated>1795817779307</updated>
     </task>
+    <task id="LOCAL-00001" summary="Conexao com banco">
+      <option name="closed" value="true" />
+      <created>1795818005019</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795818005019</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Conexao com banco">
+      <option name="closed" value="true" />
+      <created>1795818013882</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1795818013882</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Conexao com banco" />
+    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco" />
   </component>
 </project>
