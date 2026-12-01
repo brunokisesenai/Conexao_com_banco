@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Atividade1">
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Aula 3">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/conexao/Conexao.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/conexao/Conexao.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -151,12 +152,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796164109031</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Conexao com banco - Aula 3">
+      <option name="closed" value="true" />
+      <created>1796166565899</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796166565899</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Conexao com banco" />
     <MESSAGE value="Conexao com banco - Atividade1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco - Atividade1" />
+    <MESSAGE value="Conexao com banco - Aula 3" />
+    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco - Aula 3" />
   </component>
 </project>
