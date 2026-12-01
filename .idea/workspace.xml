@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Atividade1">
-      <change beforePath="$PROJECT_DIR$/atividade/atividade1/Atividade1.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/atividade/atividade1/Atividade1.ipynb" afterDir="false" />
-    </list>
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Atividade1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -119,7 +117,23 @@
       <option name="project" value="LOCAL" />
       <updated>1795826258453</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Conexao com banco - Atividade1">
+      <option name="closed" value="true" />
+      <created>1795826809885</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795826809885</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Conexao com banco - Atividade1">
+      <option name="closed" value="true" />
+      <created>1795826852901</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795826852901</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
