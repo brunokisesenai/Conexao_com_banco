@@ -206,7 +206,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796170683652</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="Conexao com banco - Atividade 2">
+      <option name="closed" value="true" />
+      <created>1796170903636</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1796170903636</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Conexao com banco - Atividade 2">
+      <option name="closed" value="true" />
+      <created>1796171224842</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796171224843</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
