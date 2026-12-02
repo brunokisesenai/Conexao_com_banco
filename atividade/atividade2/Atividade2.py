@@ -26,21 +26,33 @@ while True:
             email_aluno = input("Email do aluno: ")
             valores_aluno = (nome_aluno, email_aluno)
 
-            cursor.execute(paramentros_sql, valores_aluno)
-            conexao.commit()
+            try:
+                cursor.execute(paramentros_sql, valores_aluno)
+                conexao.commit()  #responsável por enviar a informação para o banco de dados
+                print("Aluno cadastrado com sucesso!")
+            except mysql.connector.Error as error:
+                conexao.rollback()
+                print("Erro ao inserir aluno\nTipo do erro: ", error)
         case 2:
-            sql_matricula = """ 
-                    INSERT INTO matricula(aluno_id, curso, data_matricula) VALUES 
-                    (%s, %s, %s)
-                    """
+            try:
+                sql_matricula = """ 
+                     INSERT INTO matricula(aluno_id, curso, data_matricula) VALUES 
+                     (%s, %s, %s)
+                     """
 
-            id_aluno = input("id do aluno: ")
-            curso_aluno = input("Curso do aluno: ")
-            data_aluno = input("Data de matrícula: ")
-            matricula_aluno = (id_aluno, curso_aluno, data_aluno)
+                id_aluno = input("id do aluno: ")
+                curso_aluno = input("Curso do aluno: ")
+                data_aluno = input("Data de matrícula: ")
+                matricula_aluno = (id_aluno, curso_aluno, data_aluno)
 
-            cursor.execute(sql_matricula, matricula_aluno)
-            conexao.commit()
+                cursor.execute(sql_matricula, matricula_aluno)
+                conexao.commit()
+            except ValueError:
+                conexao.rollback()
+            except mysql.connector.Error as error:
+                conexao.rollback()
+                print("Erro inesperado: ", error)
+
         case  3:
             cursor.execute("SELECT * FROM alunos")  # executar um comado no servidor MySQL
             dados = cursor.fetchall()  # puxar esses dados e armazenar na variável
