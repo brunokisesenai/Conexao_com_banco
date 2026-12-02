@@ -36,6 +36,8 @@ while True:
 
             for alunos in dados:
                 print(alunos)
+        case 4:
+            pass
         case 5:
             cursor.execute("""
             -- CONSULTA DE DADOS DE MAIS DE UMA TABELA
