@@ -1,3 +1,5 @@
+from unittest import case
+
 import mysql.connector
 # FAZER A CONEXÃO COM O BANCO
 conexao = mysql.connector.connect(
@@ -15,7 +17,9 @@ while True:
                       "2 | Matricular aluno\n"
                       "3 | Listar todos os alunos\n"
                       "4 | Listar todas as matriculas\n"
-                      "5 | Sair\n\nSua resposta:"))
+                      "5 | Apagar cadastro\n"
+                      "6 | \n"
+                      "7 | Sair\n\nSua resposta:"))
     match opcao:
         case 1:
             paramentros_sql = '''
@@ -66,6 +70,22 @@ while True:
             for alunos in dados:
                 print(alunos)
         case 5:
+            try:
+                apagar_matricula_sql = "DELETE FROM matricula WHERE aluno_id = %s"
+                apagar_aluno_sql = "DELETE FROM alunos WHERE id = %s"
+
+                aluno_id = int(input("Id do aluno: "))
+                cursor.execute(apagar_matricula_sql, (aluno_id,))
+                cursor.execute(apagar_matricula_sql, (aluno_id,))
+                conexao.commit()
+            except ValueError:
+                conexao.rollback()
+                print("Digite o ID correspondente ao aluno")
+            except mysql.connector.Error as error:
+                conexao.rollback()
+                print("Erro inesperado: ", error)
+
+        case 7:
             cursor.execute("""
             -- CONSULTA DE DADOS DE MAIS DE UMA TABELA
             SELECT a.nome, m.curso, m.data_matricula
@@ -78,3 +98,5 @@ while True:
                 print(f"Nome: {nome}, Curso: {curso}, Data: {data}")
             conexao.close()
             break
+        #case_:
+         #   print("Opção inválida")
