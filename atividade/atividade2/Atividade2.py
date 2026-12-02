@@ -29,7 +29,18 @@ while True:
             cursor.execute(paramentros_sql, valores_aluno)
             conexao.commit()
         case 2:
-            pass
+            sql_matricula = """ 
+                    INSERT INTO matricula(aluno_id, curso, data_matricula) VALUES 
+                    (%s, %s, %s)
+                    """
+
+            id_aluno = input("id do aluno: ")
+            curso_aluno = input("Curso do aluno: ")
+            data_aluno = input("Data de matrícula: ")
+            matricula_aluno = (id_aluno, curso_aluno, data_aluno)
+
+            cursor.execute(sql_matricula, matricula_aluno)
+            conexao.commit()
         case  3:
             cursor.execute("SELECT * FROM alunos")  # executar um comado no servidor MySQL
             dados = cursor.fetchall()  # puxar esses dados e armazenar na variável
@@ -37,7 +48,11 @@ while True:
             for alunos in dados:
                 print(alunos)
         case 4:
-            pass
+            cursor.execute("SELECT * FROM matricula")  # executar um comado no servidor MySQL
+            dados = cursor.fetchall()  # puxar esses dados e armazenar na variável
+
+            for alunos in dados:
+                print(alunos)
         case 5:
             cursor.execute("""
             -- CONSULTA DE DADOS DE MAIS DE UMA TABELA
