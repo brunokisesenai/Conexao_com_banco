@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Aula 3">
-      <change afterPath="$PROJECT_DIR$/atividade/atividade2/Atividade2.py" afterDir="false" />
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Atividade 2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conexao/Conexao.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/conexao/Conexao.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,6 +17,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Jupyter Notebook" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -183,13 +185,30 @@
       <option name="project" value="LOCAL" />
       <updated>1796169661492</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="Conexao com banco - Atividade 2">
+      <option name="closed" value="true" />
+      <created>1796169712498</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796169712498</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Conexao com banco - Atividade 2">
+      <option name="closed" value="true" />
+      <created>1796169811390</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796169811390</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Conexao com banco" />
     <MESSAGE value="Conexao com banco - Atividade1" />
     <MESSAGE value="Conexao com banco - Aula 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco - Aula 3" />
+    <MESSAGE value="Conexao com banco - Atividade 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco - Atividade 2" />
   </component>
 </project>
