@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Aula 3" />
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - Aula 3">
+      <change afterPath="$PROJECT_DIR$/atividade/atividade2/Atividade2.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -173,7 +175,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796169073890</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="Conexao com banco - Aula 3">
+      <option name="closed" value="true" />
+      <created>1796169661492</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796169661492</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">

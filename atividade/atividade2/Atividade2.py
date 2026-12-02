@@ -1,0 +1,51 @@
+import mysql.connector
+# FAZER A CONEXÃO COM O BANCO
+conexao = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password='root',
+    database='db_aula_python'
+)
+# CURSOR -> Usado para fazer os comandos sql
+cursor = conexao.cursor()
+
+while True:
+    print("Escolha uma opção")
+    opcao = int(input("1 | Adicionar aluno\n"
+                      "2 | Matricular aluno\n"
+                      "3 | Listar todos os alunos\n"
+                      "4 | Listar todas as matriculas\n"
+                      "5 | Sair\n\nSua resposta:"))
+    match opcao:
+        case 1:
+            paramentros_sql = '''
+            INSERT INTO alunos (nome, email) VALUES
+            (%s, %s);
+            '''
+            nome_aluno = input("Nome do aluno: ")
+            email_aluno = input("Email do aluno: ")
+            valores_aluno = (nome_aluno, email_aluno)
+
+            cursor.execute(paramentros_sql, valores_aluno)
+            conexao.commit()
+        case 2:
+            pass
+        case  3:
+            cursor.execute("SELECT * FROM alunos")  # executar um comado no servidor MySQL
+            dados = cursor.fetchall()  # puxar esses dados e armazenar na variável
+
+            for alunos in dados:
+                print(alunos)
+        case 5:
+            cursor.execute("""
+            -- CONSULTA DE DADOS DE MAIS DE UMA TABELA
+            SELECT a.nome, m.curso, m.data_matricula
+            FROM matricula m
+            JOIN alunos a ON m.aluno_id = a.id;
+            """) # executar um comado no servidor MySQL
+            dados = cursor.fetchall() # puxar esses dados e armazenar na variável
+
+            for nome, curso, data in dados:
+                print(f"Nome: {nome}, Curso: {curso}, Data: {data}")
+            conexao.close()
+            break
