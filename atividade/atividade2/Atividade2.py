@@ -18,7 +18,7 @@ while True:
                       "3 | Listar todos os alunos\n"
                       "4 | Listar todas as matriculas\n"
                       "5 | Apagar cadastro\n"
-                      "6 | \n"
+                      "6 | Alterar dados do aluno\n"
                       "7 | Sair\n\nSua resposta:"))
     match opcao:
         case 1:
@@ -84,6 +84,21 @@ while True:
             except mysql.connector.Error as error:
                 conexao.rollback()
                 print("Erro inesperado: ", error)
+        case 6:
+            try:
+                aluno_id = int(input("Id do aluno: "))
+                novo_nome = input("Nome do aluno: ")
+                novo_email = input("Email do aluno: ")
+
+                cursor.execute("UPDATE alunos SET nome = %s, email = %s WHERE id = %s;",
+                               (novo_nome, novo_email, aluno_id)
+                )
+            except ValueError:
+                conexao.rollback()
+                print("Digite o ID correspondente ao aluno")
+            except mysql.connector.Error as error:
+                conexao.rollback()
+                print("Erro inesperado: ", error)
 
         case 7:
             cursor.execute("""
@@ -98,5 +113,5 @@ while True:
                 print(f"Nome: {nome}, Curso: {curso}, Data: {data}")
             conexao.close()
             break
-        #case_:
-         #   print("Opção inválida")
+        case _:
+           print("Opção não inclusa\n")
