@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="Conexao com banco - AULA 3">
-      <change afterPath="$PROJECT_DIR$/conexao_com_ia/IA_simples.py" afterDir="false" />
+    <list default="true" id="be242e5f-ada7-4f36-9fcf-e8455a081b52" name="Changes" comment="IA Simples">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/conexao_com_ia/IA_simples.py" beforeDir="false" afterPath="$PROJECT_DIR$/conexao_com_ia/IA_simples.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -315,7 +315,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796336430408</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="Conexao com banco - AULA 3">
+      <option name="closed" value="true" />
+      <created>1796337909663</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1796337909663</updated>
+    </task>
+    <task id="LOCAL-00032" summary="IA Simples">
+      <option name="closed" value="true" />
+      <created>1796338263420</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1796338263420</updated>
+    </task>
+    <option name="localTasksCounter" value="33" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -324,6 +340,7 @@
     <MESSAGE value="Conexao com banco - Aula 3" />
     <MESSAGE value="Conexao com banco - Atividade 2" />
     <MESSAGE value="Conexao com banco - AULA 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="Conexao com banco - AULA 3" />
+    <MESSAGE value="IA Simples" />
+    <option name="LAST_COMMIT_MESSAGE" value="IA Simples" />
   </component>
 </project>
