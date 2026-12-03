@@ -59,9 +59,11 @@ previsoes = modelo_complexo.predict(x_estudos)
 mae = mean_absolute_error(y_notas, previsoes)
 
 # Faz a previsão para um aluno que estudou 10 horas
-estimativa = modelo_complexo.predict([[10]])[0]
+estimativa_horas = 10.47
+estimativa = modelo_complexo.predict([[estimativa_horas]])[0]
 
-print(f"Estimativa para o aluno que tiver 10 horas de estudo: {estimativa:.2f}")
+print(f"Estimativa para o aluno que tiver {estimativa_horas} horas de estudo: "
+      f"{np.clip(estimativa, a_min=0.0, a_max=10.0):.2f}")
 print(f"Coeficiente angular (ganho médio por hora): {modelo_complexo.coef_[0]:.2f}")
 print(f"Erro médio absoluto: {mae:.2f}")
 
