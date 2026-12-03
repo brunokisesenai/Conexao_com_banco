@@ -19,7 +19,7 @@ nota_estimada = modelo_simples.predict(horas_novas)
 
 #GERANDO VALORES
 
-rng = np.random.default_rng()
+rng = np.random.default_rng(42)
 n_linhas = 10_000
 
 horas_estudos = rng.uniform(2, 10, size=n_linhas)
